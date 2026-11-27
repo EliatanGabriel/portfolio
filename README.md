@@ -31,14 +31,14 @@ Além disso, o projeto também serve como prática contínua em desenvolvimento 
 
 ## 🎯 Funcionalidades
 
-- Layout moderno e responsivo
-- Navbar fixa
-- Seção de projetos
-- Cards interativos
-- Links para GitHub e LinkedIn
+- Layout editorial responsivo com hierarquia visual clara
+- Cabeçalho fixo com menu mobile acessível
+- Navegação ativa conforme a seção visível
+- Animações de entrada respeitando `prefers-reduced-motion`
+- Cards de projetos, skills, experiência e contatos
+- Links para GitHub, LinkedIn, WhatsApp e e-mail
 - Download de currículo
-- Estrutura semântica
-- Design adaptado para mobile
+- Meta tags para compartilhamento e estrutura semântica
 
 ---
 
@@ -46,11 +46,12 @@ Além disso, o projeto também serve como prática contínua em desenvolvimento 
 
 ```bash
 📦 portfolio
- ┣ 📂 Assets
- ┃ ┣ 📂 Curriculo
- ┃ ┗ 📜 profile.png
- ┣ 📜 index.html
- ┣ 📜 style.css
- ┣ 📜 main.js
- ┗ 📜 README.md
-
+  ┣ 📂 Assets
+  ┃ ┣ 📂 Curriculo
+  ┃ ┣ 📜 profile.jpeg
+  ┃ ┗ 📜 logo.png
+  ┣ 📜 index.html
+  ┣ 📜 style.css
+  ┣ 📜 main.js
+  ┗ 📜 README.md
+```

@@ -1,46 +1,77 @@
-/* =============================================
-   MAIN.JS - ELIATAN GABRIEL
-   ============================================= */
+const navLinks = document.querySelectorAll(".nav-link");
+const sections = document.querySelectorAll("main > section[id], header[id]");
+const menuToggle = document.querySelector(".menu-toggle");
+const navList = document.querySelector("#nav-list");
 
-// ─── NAVBAR ATIVA NO SCROLL ───────────────────
-const navLinks = document.querySelectorAll('.nav-link');
-const sections = document.querySelectorAll('main > section[id], header[id]');
+function closeMenu() {
+  navList.classList.remove("is-open");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", "Abrir menu");
+}
 
-const observerNav = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const id = entry.target.getAttribute('id');
-      navLinks.forEach(link => {
-        link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+menuToggle.addEventListener("click", () => {
+  const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+
+  navList.classList.toggle("is-open", !isOpen);
+  menuToggle.setAttribute("aria-expanded", String(!isOpen));
+  menuToggle.setAttribute("aria-label", isOpen ? "Abrir menu" : "Fechar menu");
+});
+
+navLinks.forEach((link) => link.addEventListener("click", closeMenu));
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") closeMenu();
+});
+
+document.addEventListener("click", (event) => {
+  if (!navList.contains(event.target) && !menuToggle.contains(event.target)) {
+    closeMenu();
+  }
+});
+
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 760) closeMenu();
+});
+
+if ("IntersectionObserver" in window) {
+  const observerNav = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+
+        const id = entry.target.getAttribute("id");
+        navLinks.forEach((link) => {
+          const isActive = link.getAttribute("href") === `#${id}`;
+          link.classList.toggle("active", isActive);
+          if (isActive) {
+            link.setAttribute("aria-current", "location");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
       });
-    }
-  });
-}, {
-  rootMargin: '-40% 0px -55% 0px'
-});
+    },
+    { rootMargin: "-35% 0px -60% 0px" }
+  );
 
-sections.forEach(section => observerNav.observe(section));
+  sections.forEach((section) => observerNav.observe(section));
 
-// ─── ANIMAÇÃO DE ENTRADA (FADE IN) ───────────────
-const fadeElements = document.querySelectorAll(
-  'header, .home-content, .sobre, .skill-card, .card, .contatos ul li'
-);
+  if (document.documentElement.classList.contains("js")) {
+    const revealElements = document.querySelectorAll("[data-reveal]");
+    const observerReveal = new IntersectionObserver(
+      (entries, observer) => {
+        entries
+          .filter((entry) => entry.isIntersecting)
+          .forEach((entry, index) => {
+            setTimeout(() => entry.target.classList.add("is-visible"), index * 70);
+            observer.unobserve(entry.target);
+          });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+    );
 
-fadeElements.forEach(el => el.classList.add('fade-in'));
+    revealElements.forEach((element) => observerReveal.observe(element));
+  }
+}
 
-const observerFade = new IntersectionObserver((entries) => {
-  entries.forEach((entry, i) => {
-    if (entry.isIntersecting) {
-      
-      // Stagger: cada elemento entra 80ms depois do anterior
-      setTimeout(() => {
-        entry.target.classList.add('visible');
-      }, i * 80);
-      observerFade.unobserve(entry.target);
-    }
-  });
-}, {
-  threshold: 0.1
-});
-
-fadeElements.forEach(el => observerFade.observe(el));
+document.querySelector("#year").textContent = new Date().getFullYear();

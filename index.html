@@ -3,290 +3,757 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070B14" />
+
+    <title>Eliatan Gabriel | QA & Web Developer</title>
     <meta
       name="description"
-      content="Portfólio de Eliatan Gabriel, estudante de Ciência da Computação, QA e Web Developer. Jundiaí, SP."
+      content="Portfólio de Eliatan Gabriel, estudante de Ciência da Computação, QA e Web Developer. Projetos, habilidades e experiência em Jundiaí, SP."
     />
 
-    <link rel="icon" href="Assets/favicon.ico" type="image/x-icon" />
+    <link rel="canonical" href="https://eliatangabriel.github.io/portfolio/" />
 
-    <!-- Fontes -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Eliatan Gabriel | QA & Web Developer" />
+    <meta
+      property="og:description"
+      content="Construo soluções web e trabalho com qualidade de software. Conheça meus projetos, skills e experiência."
+    />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://eliatangabriel.github.io/portfolio/" />
+    <meta
+      property="og:image"
+      content="https://eliatangabriel.github.io/portfolio/Assets/profile.jpeg"
+    />
+    <meta property="og:image:width" content="400" />
+    <meta property="og:image:height" content="400" />
+    <meta property="og:image:alt" content="Foto de Eliatan Gabriel" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Eliatan Gabriel | QA & Web Developer" />
+    <meta
+      name="twitter:description"
+      content="Projetos, habilidades e experiência em QA e Web Development."
+    />
+    <meta
+      name="twitter:image"
+      content="https://eliatangabriel.github.io/portfolio/Assets/profile.jpeg"
+    />
+
+    <link rel="icon" href="Assets/logo.png" type="image/png" />
+    <link rel="apple-touch-icon" href="Assets/logo.png" />
+
+    <script>
+      if (
+        "IntersectionObserver" in window &&
+        window.matchMedia &&
+        !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ) {
+        document.documentElement.classList.add("js");
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Eliatan Gabriel",
+        "url": "https://eliatangabriel.github.io/portfolio/",
+        "email": "mailto:eliatangabriel221@gmail.com",
+        "jobTitle": "QA & Web Developer",
+        "description": "Estudante de Ciência da Computação, QA e Web Developer em Jundiaí, SP.",
+        "sameAs": [
+          "https://github.com/EliatanGabriel",
+          "https://www.linkedin.com/in/eliatan-gabriel-84a034315/"
+        ],
+        "knowsAbout": [
+          "Quality Assurance",
+          "Web Development",
+          "JavaScript",
+          "TypeScript",
+          "Cypress",
+          "Git",
+          "GitHub"
+        ]
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
 
     <link rel="stylesheet" href="style.css" />
     <script src="main.js" defer></script>
-
-    <title>Eliatan Gabriel | QA & Web Developer</title>
   </head>
 
   <body>
-    <!-- HEADER -->
-    <header id="home">
-      <h1>Olá, meu nome é Eliatan Gabriel</h1>
-      <p class="subtitle">Ciência da Computação • QA • Web Development</p>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header" id="home">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Eliatan Gabriel, voltar ao início">
+          <span class="brand-mark" aria-hidden="true">EG</span>
+          <span class="brand-name">Eliatan Gabriel</span>
+        </a>
+
+        <nav class="navbar" aria-label="Navegação principal">
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="nav-list"
+            aria-label="Abrir menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <ul class="nav-list" id="nav-list">
+            <li>
+              <a class="nav-link active" href="#home" aria-current="location">Home</a>
+            </li>
+            <li><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li><a class="nav-link" href="#skills">Skills</a></li>
+            <li><a class="nav-link" href="#projetos">Projetos</a></li>
+            <li><a class="nav-link" href="#experiencias">Experiências</a></li>
+            <li><a class="nav-link" href="#contatos">Contatos</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <!-- NAVBAR -->
-    <nav class="navbar">
-      <ul>
-        <li><a href="#home" class="nav-link">Home</a></li>
-        <li><a href="#sobre" class="nav-link">Sobre</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#projetos" class="nav-link">Projetos</a></li>
-        <li><a href="#experiencias" class="nav-link">Experiências</a></li>
-        <li><a href="#contatos" class="nav-link">Contatos</a></li>
-      </ul>
-    </nav>
-
-    <main>
-      <!-- HOME -->
-      <section class="home">
-        <div class="home-content">
-          <div class="home-texto">
-            <p class="home-tag">Disponível para oportunidades</p>
-
-            <h2>Construindo soluções através da tecnologia</h2>
-
-            <p>
-              Foco em <span>QA</span> e <span>Web Development</span>
+    <main id="conteudo" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy" data-reveal>
+            <p class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              Disponível para oportunidades
             </p>
 
-            <div class="botoes">
-              <!-- <a
-                href="https://wa.me/5511933125277?text=Olá%20Eliatan,%20vi%20seu%20portfólio."
+            <h1 id="hero-title">
+              Olá, sou
+              <span class="gradient-text">Eliatan Gabriel</span>
+            </h1>
+
+            <p class="hero-lead">
+              Transformo ideias em interfaces funcionais e uso testes para
+              entregar software com mais qualidade.
+            </p>
+
+            <p class="hero-role">Ciência da Computação • QA • Web Development</p>
+
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/5511933125277?text=Ol%C3%A1%20Eliatan,%20vi%20seu%20portf%C3%B3lio."
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn-primary"
               >
-                Falar Comigo
-              </a> -->
+                Falar comigo <span aria-hidden="true">→</span>
+              </a>
               <a
+                class="btn btn-ghost"
                 href="Assets/Curriculo/Curriculo_Eliatan_Gabriel_pdf.pdf"
                 download
-                class="btn-secondary"
               >
-                Ver Currículo
+                Ver currículo <span aria-hidden="true">↓</span>
               </a>
             </div>
+
+            <dl class="hero-facts">
+              <div>
+                <dt>Foco</dt>
+                <dd>QA & Web</dd>
+              </div>
+              <div>
+                <dt>Atuação</dt>
+                <dd>Estágio em TI</dd>
+              </div>
+              <div>
+                <dt>Local</dt>
+                <dd>Jundiaí, SP</dd>
+              </div>
+            </dl>
           </div>
 
-          <img
-            src="Assets/profile.png"
-            alt="Foto de Eliatan Gabriel"
-            class="foto-perfil"
-          />
+          <div class="hero-visual" data-reveal>
+            <div class="photo-stage">
+              <div class="photo-frame">
+                <img
+                  src="Assets/profile.jpeg"
+                  alt="Foto de Eliatan Gabriel"
+                  width="400"
+                  height="400"
+                  fetchpriority="high"
+                />
+              </div>
+
+              <div class="float-card float-card-top">
+                <span class="float-icon" aria-hidden="true">✓</span>
+                <span>
+                  <strong>QA</strong>
+                  <small>Testes & documentação</small>
+                </span>
+              </div>
+
+              <div class="float-card float-card-bottom">
+                <span class="float-icon" aria-hidden="true">&lt;/&gt;</span>
+                <span>
+                  <strong>Web</strong>
+                  <small>HTML • CSS • JavaScript</small>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <a class="scroll-hint" href="#sobre">
+            Conheça minha trajetória <span aria-hidden="true">↓</span>
+          </a>
         </div>
       </section>
 
-      <!-- SOBRE -->
-      <section class="sobre" id="sobre">
-        <h2>Sobre Mim</h2>
+      <section class="section sobre" id="sobre" aria-labelledby="sobre-title">
+        <div class="container about-grid">
+          <div class="section-copy" data-reveal>
+            <p class="section-kicker">01 — Sobre</p>
+            <h2 id="sobre-title">Um pouco sobre mim</h2>
+            <p class="section-intro">
+              Unindo visão de qualidade e desenvolvimento em um mesmo perfil.
+            </p>
 
-        <p>
-          Estudante de Ciência da Computação com experiência prática em QA e
-          desenvolvimento web, atuando como estagiário na New Alpha Soluções
-          Logísticas.
-        </p>
+            <div class="about-text">
+              <p>
+                Estudante de Ciência da Computação com experiência prática em QA
+                e desenvolvimento web, atuando como estagiário na New Alpha
+                Soluções Logísticas.
+              </p>
+              <p>
+                Trabalho com planejamento de testes, bug tracking, documentação
+                de software e manutenção de sites — sempre buscando processos
+                claros e entregas confiáveis.
+              </p>
+              <p>
+                Perfil analítico, organizado e em constante evolução técnica,
+                construindo experiência real através de projetos práticos e
+                desafios do dia a dia profissional.
+              </p>
+            </div>
 
-        <p>
-          Trabalho com planejamento de testes, bug tracking, documentação de
-          software e manutenção de sites — unindo visão de qualidade e
-          desenvolvimento no mesmo perfil.
-        </p>
+            <h3>Interesses</h3>
+            <ul class="chip-list" aria-label="Meus interesses">
+              <li>QA & Qualidade de Software</li>
+              <li>Web Development</li>
+              <li>Automação</li>
+              <li>Tecnologia e Inovação</li>
+            </ul>
+          </div>
 
-        <p>
-          Perfil analítico, organizado e em constante evolução técnica,
-          construindo experiência real através de projetos práticos e desafios
-          do dia a dia profissional.
-        </p>
-
-        <h3>Interesses</h3>
-
-        <ul>
-          <li>QA & Qualidade de Software</li>
-          <li>Web Development</li>
-          <li>Automação</li>
-          <li>Tecnologia e Inovação</li>
-        </ul>
+          <aside class="info-panel" data-reveal>
+            <h3>Resumo rápido</h3>
+            <dl class="info-list">
+              <div>
+                <dt>Área</dt>
+                <dd>QA & Web Development</dd>
+              </div>
+              <div>
+                <dt>Experiência</dt>
+                <dd>Estagiário de TI & QA</dd>
+              </div>
+              <div>
+                <dt>Formação</dt>
+                <dd>Ciência da Computação</dd>
+              </div>
+              <div>
+                <dt>Localização</dt>
+                <dd>Jundiaí, SP</dd>
+              </div>
+            </dl>
+            <a class="panel-cta" href="mailto:eliatangabriel221@gmail.com">
+              Vamos conversar <span aria-hidden="true">→</span>
+            </a>
+          </aside>
+        </div>
       </section>
 
-      <!-- SKILLS -->
-      <section class="skills" id="skills">
-        <h2>Minhas Skills</h2>
-        <p>Tecnologias e ferramentas utilizadas no desenvolvimento e rotina de TI.</p>
-
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3>Frontend</h3>
-            <ul>
-              <li>HTML5</li>
-              <li>CSS3</li>
-              <li>JavaScript</li>
-            </ul>
+      <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="section-kicker">02 — Skills</p>
+            <h2 id="skills-title">Ferramentas que uso</h2>
+            <p class="section-intro">
+              Tecnologias e práticas que fazem parte da minha rotina de
+              desenvolvimento, testes e documentação.
+            </p>
           </div>
 
-          <div class="skill-card">
-            <h3>Backend</h3>
-            <ul>
-              <li>Python</li>
-              <li>SQL</li>
-              <li>Lógica de Programação</li>
-            </ul>
+          <div class="skills-grid">
+            <article class="skill-card" data-reveal>
+              <span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Frontend</h3>
+              <ul class="tag-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" data-reveal>
+              <span class="skill-symbol" aria-hidden="true">{ }</span>
+              <h3>Backend & Dados</h3>
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>SQL</li>
+                <li>MySQL</li>
+                <li>SQLite</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" data-reveal>
+              <span class="skill-symbol" aria-hidden="true">✓</span>
+              <h3>QA</h3>
+              <ul class="tag-list">
+                <li>Automação de testes</li>
+                <li>Planejamento</li>
+                <li>Bug tracking</li>
+                <li>Documentação</li>
+                <li>Análise de gaps</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" data-reveal>
+              <span class="skill-symbol" aria-hidden="true">#</span>
+              <h3>Ferramentas</h3>
+              <ul class="tag-list">
+                <li>Cypress</li>
+                <li>Postman</li>
+                <li>Git & GitHub</li>
+                <li>VS Code</li>
+                <li>Cursor</li>
+                <li>Excel</li>
+                <li>Trello</li>
+                <li>Jira</li>
+              </ul>
+            </article>
+
+            <article class="skill-card" data-reveal>
+              <span class="skill-symbol" aria-hidden="true">▣</span>
+              <h3>Sistemas</h3>
+              <ul class="tag-list">
+                <li>Windows</li>
+                <li>Linux</li>
+                <li>Ubuntu</li>
+                <li>Debian</li>
+                <li>Fedora</li>
+              </ul>
+            </article>
           </div>
 
-          <div class="skill-card">
-            <h3>QA</h3>
-            <ul>
-              <li>Automação de Teste</li>
-              <li>Planejamento de Testes</li>
-              <li>Rastreamento de Bugs</li>
-              <li>Documentação</li>
-              <li>Análise de Gaps</li>
-            </ul>
-          </div>
-
-          <div class="skill-card">
-            <h3>Ferramentas</h3>
-            <ul>
-              <li>Cypress</li>
-              <li>Git & GitHub</li>
-              <li>VS Code</li>
-              <li>MySQL</li>
-              <li>Excel</li>
-            </ul>
-          </div>
-
-          <div class="skill-card">
-            <h3>Sistemas</h3>
-            <ul>
-              <li>Windows</li>
-              <li>Linux (Ubuntu)</li>
+          <div class="learning-strip" data-reveal>
+            <div>
+              <p class="learning-label">Em aprendizado</p>
+              <p class="learning-text">
+                Temas que tenho estudado para evoluir como profissional.
+              </p>
+            </div>
+            <ul class="tag-list">
+              <li>React.js</li>
+              <li>Nest.js</li>
+              <li>Redes e computadores</li>
+              <li>Arquitetura de software</li>
             </ul>
           </div>
         </div>
       </section>
 
-      <!-- PROJETOS -->
-      <section class="projetos" id="projetos">
-        <h2>Projetos</h2>
-
-        <div class="cards">
-          <article class="card">
-            <h3>Portfólio Pessoal</h3>
-            <p class="card-tech">HTML5 • CSS3</p>
-            <p>
-              Site pessoal desenvolvido do zero para apresentar minha
-              trajetória, projetos e habilidades. Foco em design limpo,
-              responsividade e estrutura semântica.
+      <section class="section" id="projetos" aria-labelledby="projetos-title">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="section-kicker">03 — Projetos</p>
+            <h2 id="projetos-title">Coisas que construí</h2>
+            <p class="section-intro">
+              Projetos práticos para exercitar código, design e boas práticas.
             </p>
-            <a
-              href="https://eliatangabriel.github.io/Portif-lio/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver Projeto →
-            </a>
-          </article>
+          </div>
 
-          <article class="card">
-            <h3>TaskFlow (Em Desenvolvimento)</h3>
-            <p class="card-tech">HTML5 • CSS3 • JavaScript</p>
-            <p>
-              Organizador de tarefas (to-do list) desenvolvido em HTML, CSS e
-              JavaScript puro, com foco em lógica de manipulação de dados,
-              persistência local e boas práticas de organização de código.
-            </p>
+          <div class="cards">
+            <article class="project-card" data-reveal>
+              <div class="project-preview preview-portfolio" aria-hidden="true">
+                <div class="preview-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="preview-content">
+                  <span class="preview-file">index.html</span>
+                  <strong>eliatan.dev</strong>
+                  <span class="preview-lines"><i></i><i></i><i></i></span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>01</span>
+                  <span>Pessoal</span>
+                </div>
+                <h3>Portfólio Pessoal</h3>
+                <ul class="tag-list">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                </ul>
+                <p>
+                  Site pessoal desenvolvido do zero para apresentar minha
+                  trajetória, projetos e habilidades, com foco em design limpo,
+                  responsividade e estrutura semântica.
+                </p>
+                <div class="project-links">
+                  <a
+                    class="project-link"
+                    href="https://eliatangabriel.github.io/portfolio/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver site <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    class="project-link"
+                    href="https://github.com/EliatanGabriel/portfolio"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver código <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
 
-            <a
-            href="https://github.com/EliatanGabriel/taskflow"
-            target="_blank"
-            rel="noopener noreferrer"
-            >
-            Ver Projeto
-            </a>
-          </article>
+            <article class="project-card" data-reveal>
+              <div class="project-preview preview-rh" aria-hidden="true">
+                <div class="preview-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="preview-content">
+                  <span class="preview-file">consultoria.js</span>
+                  <strong>AC Consultoria</strong>
+                  <span class="preview-lines"><i></i><i></i><i></i></span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>02</span>
+                  <span>Institucional</span>
+                </div>
+                <h3>AC Consultoria de RH</h3>
+                <ul class="tag-list">
+                  <li>HTML5</li>
+                  <li>CSS3</li>
+                  <li>JavaScript</li>
+                </ul>
+                <p>
+                  Site institucional para uma empresa de consultoria em
+                  Recursos Humanos, com interface responsiva, organizada e
+                  intuitiva.
+                </p>
+                <a
+                  class="project-link"
+                  href="https://github.com/EliatanGabriel/AC-Consutoria-de-RH"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver no GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
 
-          <article class="card">
-            <h3>AC-Consultoria de RH</h3>
-            <p class="card-tech">HTML5 • CSS3 • JavaScript</p>
-            <p>
-              Desenvolvimento de um site institucional para uma empresa de consultoria em Recursos Humanos, aplicando boas práticas de HTML5, CSS3 e JavaScript para criar uma interface responsiva, organizada e intuitiva.
-            </p>
+            <article class="project-card" data-reveal>
+              <div class="project-preview preview-finance" aria-hidden="true">
+                <div class="preview-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="preview-content">
+                  <span class="preview-file">noazul.ts</span>
+                  <strong>NoAzul</strong>
+                  <span class="preview-lines"><i></i><i></i><i></i></span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>03</span>
+                  <span>Finanças</span>
+                </div>
+                <h3>NoAzul — Finanças Pessoais</h3>
+                <ul class="tag-list">
+                  <li>React</li>
+                  <li>TypeScript</li>
+                  <li>Vite</li>
+                  <li>SQLite</li>
+                  <li>Tauri</li>
+                </ul>
+                <p>
+                  Organizador de finanças pessoais com movimentos, cartões,
+                  metas, orçamentos e relatórios. Funciona offline com banco
+                  local e também conta com versão desktop via Tauri.
+                </p>
+                <div class="project-links">
+                  <a
+                    class="project-link"
+                    href="https://noazul-psi.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver demo <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    class="project-link"
+                    href="https://github.com/EliatanGabriel/Projeto---Financeioro"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Ver código <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
 
-            <a
-            href="https://github.com/EliatanGabriel/AC-Consutoria-de-RH"
-            target="_blank"
-            rel="noopener noreferrer"
-            >
-            Ver Projeto
-            </a>
-          </article>
+            <article class="project-card" data-reveal>
+              <div class="project-preview preview-orders" aria-hidden="true">
+                <div class="preview-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="preview-content">
+                  <span class="preview-file">ordexa.tsx</span>
+                  <strong>Ordexa</strong>
+                  <span class="preview-lines"><i></i><i></i><i></i></span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>04</span>
+                  <span>SaaS</span>
+                </div>
+                <h3>PedidoPro — Gestão de Pedidos</h3>
+                <ul class="tag-list">
+                  <li>Next.js</li>
+                  <li>TypeScript</li>
+                  <li>Prisma</li>
+                  <li>PostgreSQL</li>
+                  <li>Tailwind</li>
+                </ul>
+                <p>
+                  Aplicação multiempresa para gestão de pedidos, clientes e
+                  estoque, com painel administrativo, loja pública, assinaturas
+                  e notificações por e-mail.
+                </p>
+                <a
+                  class="project-link"
+                  href="https://github.com/EliatanGabriel/PedidoPro"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver no GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
 
+            <article class="project-card" data-reveal>
+              <div class="project-preview preview-webstudio" aria-hidden="true">
+                <div class="preview-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="preview-content">
+                  <span class="preview-file">webstudio.php</span>
+                  <strong>WebStudio OS</strong>
+                  <span class="preview-lines"><i></i><i></i><i></i></span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>05</span>
+                  <span>Gestão</span>
+                </div>
+                <h3>Criador de Sites — WebStudio OS</h3>
+                <ul class="tag-list">
+                  <li>Laravel</li>
+                  <li>React</li>
+                  <li>Inertia.js</li>
+                  <li>TypeScript</li>
+                  <li>PostgreSQL</li>
+                </ul>
+                <p>
+                  Plataforma interna para centralizar clientes, demandas,
+                  projetos, tarefas e sites publicados, padronizando a produção
+                  de sites da equipe.
+                </p>
+                <a
+                  class="project-link"
+                  href="https://github.com/EliatanGabriel/Projeto---Criador-de-Sites"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver no GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" data-reveal>
+              <div class="project-preview preview-celebro" aria-hidden="true">
+                <div class="preview-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="preview-content">
+                  <span class="preview-file">vault.md</span>
+                  <strong>Celebro AI</strong>
+                  <span class="preview-lines"><i></i><i></i><i></i></span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>06</span>
+                  <span>Conhecimento</span>
+                </div>
+                <h3>Celebro AI — Vault de Conhecimento</h3>
+                <ul class="tag-list">
+                  <li>Obsidian</li>
+                  <li>Markdown</li>
+                  <li>Git</li>
+                  <li>GitHub</li>
+                </ul>
+                <p>
+                  Vault pessoal para organizar faculdade, trabalho, projetos,
+                  estudos e leituras em áreas independentes, com templates, MOCs
+                  e grafo em constelações.
+                </p>
+                <a
+                  class="project-link"
+                  href="https://github.com/EliatanGabriel/Celebro-AI"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ver no GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
-      <!-- EXPERIÊNCIAS -->
-      <section class="experiencias" id="experiencias">
-        <h2>Experiências</h2>
+      <section class="section section-alt" id="experiencias" aria-labelledby="experiencias-title">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="section-kicker">04 — Experiências</p>
+            <h2 id="experiencias-title">Onde já atuei</h2>
+            <p class="section-intro">
+              Minha experiência profissional combinando qualidade, código e
+              comunicação entre times.
+            </p>
+          </div>
 
-        <article class="card">
-          <h3>Assistente de TI & QA — Estagiário</h3>
-          <p><strong>Empresa:</strong> New Alpha Soluções Logísticas</p>
-          <p><strong>Período:</strong> Fev 2026 - Atual</p>
+          <article class="experience-card" data-reveal>
+            <div class="experience-top">
+              <div>
+                <p class="experience-role">Assistente de TI & QA</p>
+                <h3>Estagiário · New Alpha Soluções Logísticas</h3>
+              </div>
+              <span class="experience-period">Fev 2026 — Atual</span>
+            </div>
 
-          <h4>Atividades</h4>
-          <ul>
-            <li>Atuo como QA no projeto FreeFlex: recebo branches/PRs, testar localmente em ambiente Laravel + Vite e registro os resultados no Trello.</li>
-            <li>Gerenciava reuniões entre os testers, apresentando as novidades do sistema e buscando bugs no site.</li>
-            <li>Realizo revisões formais no GitHub (Files changed → Review changes → Approve/Comment), aprovando ou comentando pull requests.</li>
-            <li>Organizo bugs, implementações e melhorias em cards do Trello, com prioridade e contexto claros, mantendo comunicação eficiente entre desenvolvedores e testers.</li>
-            <li>Desenvolvo relatórios gerenciais em Word e apoio a organização e tratamento dos testes.</li>
-          </ul>
-        </article>
+            <p class="experience-summary">
+              Atuação como estagiário em QA (Quality Assurance), com foco em
+              testes e garantia da qualidade de sistemas web:
+            </p>
+
+            <ul class="experience-list">
+              <li>Planejamento e execução de testes funcionais e de regressão</li>
+              <li>Criação e execução de cenários e casos de teste</li>
+              <li>Identificação, documentação e acompanhamento de bugs</li>
+              <li>Validação de novas funcionalidades e correções</li>
+              <li>Homologação de novas versões e funcionalidades</li>
+              <li>
+                Acompanhamento do ciclo de desenvolvimento e resolução de
+                problemas
+              </li>
+              <li>Utilização de ferramentas como Trello, Git e GitHub</li>
+              <li>
+                Colaboração com a equipe de desenvolvimento para garantir a
+                qualidade das entregas
+              </li>
+            </ul>
+
+            <ul class="tag-list" aria-label="Tecnologias usadas na experiência">
+              <li>Trello</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </article>
+        </div>
       </section>
 
-      <!-- CONTATOS -->
-      <section class="contatos" id="contatos">
-        <h2>Contatos</h2>
-        <p>Canais disponíveis para contato profissional.</p>
+      <section class="section" id="contatos" aria-labelledby="contatos-title">
+        <div class="container">
+          <div class="section-heading" data-reveal>
+            <p class="section-kicker">05 — Contatos</p>
+            <h2 id="contatos-title">Vamos conversar</h2>
+            <p class="section-intro">
+              Canais disponíveis para contato profissional e troca de ideias.
+            </p>
+          </div>
 
-        <ul>
-          <li>
+          <div class="contact-grid">
             <a
+              class="contact-card"
               href="https://github.com/EliatanGabriel"
               target="_blank"
               rel="noopener noreferrer"
-            >GitHub</a>
-          </li>
-          <li>
+              data-reveal
+            >
+              <small>GitHub</small>
+              <strong>@EliatanGabriel</strong>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
             <a
+              class="contact-card"
               href="https://www.linkedin.com/in/eliatan-gabriel-84a034315/"
               target="_blank"
               rel="noopener noreferrer"
-            >LinkedIn</a>
-          </li>
-          <li>
-            <a href="mailto:eliatangabriel221@gmail.com">E-mail</a>
-          </li>
-          <li>
+              data-reveal
+            >
+              <small>LinkedIn</small>
+              <strong>Perfil profissional</strong>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="contact-card" href="mailto:eliatangabriel221@gmail.com" data-reveal>
+              <small>E-mail</small>
+              <strong>eliatangabriel221@gmail.com</strong>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+
             <a
+              class="contact-card"
               href="https://www.instagram.com/_.eliatanzs/"
               target="_blank"
               rel="noopener noreferrer"
-            >Instagram</a>
-          </li>
-        </ul>
+              data-reveal
+            >
+              <small>Instagram</small>
+              <strong>@_.eliatanzs</strong>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
       </section>
     </main>
 
-    <!-- FOOTER -->
     <footer>
-      <p>© 2026 Eliatan Gabriel • QA & Web Developer</p>
+      <div class="container footer-inner">
+        <p>© <span id="year">2026</span> Eliatan Gabriel · QA & Web Developer</p>
+        <a href="#home">Voltar ao topo <span aria-hidden="true">↑</span></a>
+      </div>
     </footer>
   </body>
 </html>
